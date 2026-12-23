@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.pizzanomaly-map-marker {
+  border: 0;
+  background: transparent;
+}
+
+.pizzanomaly-map-marker span {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border: 3px solid white;
+  border-radius: 50% 50% 50% 0;
+  background: #d92732;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 30%);
+  transform: rotate(-45deg);
+}
+
+.pizzanomaly-map-marker span::after {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: white;
+  content: "";
+}
+
+:root {
+  color-scheme: light;
+  background: #fffcf8;
+  color: #211b1a;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #d92732; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
